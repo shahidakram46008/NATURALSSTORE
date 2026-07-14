@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Naturals Store | 100% Pure & Organic Products in Pakistan</title>
+    <meta name="description" content="Welcome to Naturals Store, your premium destination for chemical-free, pure organic products in Pakistan. Shop our Desi Ghee, Wild Honey, Himalayan Shilajit, Moringa, and Dates.">
+    <meta name="keywords" content="organic food, desi ghee pakistan, wild honey, shilajit pakistan, moringa, dates, raw honey, wellness, beauty, health store">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Naturals Store | 100% Pure & Organic Products">
+    <meta property="og:description" content="Premium destination for chemical-free, pure organic products in Pakistan. Desi Ghee, Wild Honey, Himalayan Shilajit, Moringa, and Dates.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://naturalsstore.pk/">
+    <meta property="og:image" content="assets/images/hero_bg.jpg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PUBLIC STOREFRONT CONTENT CONTAINER -->
+    <div id="storefront-view">
+        
+        <!-- Announcement Bar -->
+        <div class="announcement-bar">
+            <div class="announcement-slider">
+                <span class="announcement-item">⚡ 100% Chemical-Free, Raw & Organic E-Store in Pakistan</span>
+                <span class="announcement-item">📦 Cash on Delivery Available Nationwide</span>
+                <span class="announcement-item">🚚 Enjoy FREE Delivery on all orders above Rs. 5,000!</span>
+            </div>
+        </div>
+
+        <!-- Header Navigation -->
+        <header class="main-header">
+            <div class="header-container">
+                <!-- Logo -->
+                <a href="#" class="logo" id="logo-refresh">
+                    <span class="logo-icon">🌿</span>
+                    <div class="logo-text">
+                        <h1>NATURALS STORE</h1>
+                        <small>PREMIUM ORGANIC</small>
+                    </div>
+                </a>
+
+                <!-- Search Bar -->
+                <div class="search-box">
+                    <input type="text" id="product-search" placeholder="Search for ghee, honey, shilajit, dates...">
+                    <button class="search-btn" id="search-trigger">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </button>
+                </div>
+
+                <!-- Header Action Icons -->
+                <div class="header-actions">
+                    <a href="#" class="action-btn" id="wishlist-btn" title="Wishlist">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                        <span class="badge" id="wishlist-count">0</span>
+                    </a>
+                    <button class="action-btn" id="cart-drawer-toggle" title="Cart">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                        <span class="badge" id="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Navigation Bar -->
+        <nav class="navigation-bar">
+            <div class="nav-links">
+                <a href="#" class="nav-link active" data-category="all">Home</a>
+                <a href="#shop" class="nav-link" data-category="ghee">Desi Ghee</a>
+                <a href="#shop" class="nav-link" data-category="honey">Organic Honey</a>
+                <a href="#shop" class="nav-link" data-category="supplements">Health & Wellness</a>
+                <a href="#shop" class="nav-link" data-category="dates">Dry Fruits & Dates</a>
+                <a href="#story-section" class="nav-link">Our Story</a>
+                <a href="#" class="nav-link" id="nav-admin-portal">Admin Portal</a>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-slide active" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.45)), url('assets/images/hero_bg.jpg');">
+                <div class="hero-content">
+                    <span class="hero-tagline animate-fade-in">100% Raw & Chemical-Free</span>
+                    <h2 class="hero-title animate-slide-up">Sourced Directly From Nature</h2>
+                    <p class="hero-desc animate-fade-in">Experience premium organic Desi Ghee, pure honey variants, and authentic Himalayan Shilajit sourced ethically from local farms.</p>
+                    <div class="hero-buttons animate-slide-up">
+                        <a href="#shop" class="btn btn-primary">Shop Now</a>
+                        <a href="#story-section" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- USP Features Section -->
+        <section class="features-section">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>100% Pure & Organic</h3>
+                    <p>Completely free of artificial preservatives, additives, or chemicals.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Nationwide COD</h3>
+                    <p>Fast, reliable Cash on Delivery service to any address in Pakistan.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Quality Guarantee</h3>
+                    <p>7-day hassle-free money-back guarantee if you are not fully satisfied.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>WhatsApp Support</h3>
+                    <p>Live, friendly assistance for quick order placement and queries.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Shop Area -->
+        <section class="shop-section" id="shop">
+            <div class="section-header">
+                <h2>Our Organic Products</h2>
+                <p>Pure, healthy essentials curated for your wellness journey</p>
+                <div class="shop-filters">
+                    <button class="filter-btn active" data-filter="all">All Products</button>
+                    <button class="filter-btn" data-filter="ghee">Desi Ghee</button>
+                    <button class="filter-btn" data-filter="honey">Raw Honey</button>
+                    <button class="filter-btn" data-filter="supplements">Health Supplements</button>
+                    <button class="filter-btn" data-filter="dates">Dates & Dry Fruits</button>
+                </div>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="products-grid" id="products-container">
+                <!-- Dynamic products will be injected by app.js -->
+            </div>
+        </section>
+
+        <!-- Special Promo Section -->
+        <section class="promo-section">
+            <div class="promo-container">
+                <div class="promo-image">
+                    <img src="assets/images/honey.jpg" alt="Special Deal" id="promo-img">
+                </div>
+                <div class="promo-content">
+                    <span class="promo-badge">Limited Time Bundle Offer</span>
+                    <h2>Super Immunity Wellness Bundle</h2>
+                    <p>Boost your family's vitality with 1kg Pure Cow Ghee, 500g Wild Sidr Honey, and a 12g jar of pure Himalayan Shilajit. Formulated to increase daily energy and support physical recovery.</p>
+                    <div class="countdown-timer">
+                        <div class="timer-item"><span id="days">00</span><label>Days</label></div>
+                        <div class="timer-item"><span id="hours">00</span><label>Hours</label></div>
+                        <div class="timer-item"><span id="mins">00</span><label>Mins</label></div>
+                        <div class="timer-item"><span id="secs">00</span><label>Secs</label></div>
+                    </div>
+                    <div class="promo-pricing">
+                        <span class="old-price">Rs. 6,600</span>
+                        <span class="new-price">Rs. 5,499</span>
+                    </div>
+                    <button class="btn btn-primary" id="buy-promo-btn">Order Bundle Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Story Section -->
+        <section class="story-section" id="story-section">
+            <div class="story-container">
+                <div class="story-content">
+                    <h2>Our Sourcing & Pure Extraction</h2>
+                    <h3>Pure Treasures From Pakistan's Fertile Soil and Mountains</h3>
+                    <p>Inspired by the pristine ecology of the Thal desert region and the towering heights of the Karakoram range, Naturals Store delivers products of uncompromised purity. Our Ghee is handcrafted using traditional butter-churning methods (Madhani), while our honeys and Himalayan Shilajit are kept raw, raw-filtered, and unheated to preserve natural active compounds.</p>
+                    <p>We uphold strict quality verification standards, ensuring that every batch delivered meets premium wellness expectations.</p>
+                    <div class="story-stats">
+                        <div class="stat-item"><h4>15,000+</h4><p>Happy Customers</p></div>
+                        <div class="stat-item"><h4>100%</h4><p>Certified Organic</p></div>
+                        <div class="stat-item"><h4>COD</h4><p>All Over Pakistan</p></div>
+                    </div>
+                </div>
+                <div class="story-image">
+                    <img src="assets/images/ghee.jpg" alt="Desi Ghee Production">
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials / Reviews -->
+        <section class="reviews-section">
+            <div class="section-header">
+                <h2>Verified Customer Reviews</h2>
+                <p>What our community says about their organic lifestyle upgrades</p>
+            </div>
+            <div class="reviews-carousel">
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <h4 class="review-title">Authentic Aroma and Taste!</h4>
+                    <p class="review-text">"The Cow Desi Ghee has a beautiful granular texture and rich scent. It reminds me of the pure ghee my grandmother used to churn. Absolutely buying again."</p>
+                    <div class="reviewer">
+                        <span class="reviewer-avatar">M</span>
+                        <div class="reviewer-info">
+                            <strong>Muhammad Asif</strong>
+                            <small>Verified Buyer ✅ (Lahore)</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <h4 class="review-title">Superb Shilajit Quality</h4>
+                    <p class="review-text">"This Himalayan Shilajit is fantastic. I have noticed a substantial improvement in my stamina and joint pain relief within a week. Outstanding product."</p>
+                    <div class="reviewer">
+                        <span class="reviewer-avatar">K</span>
+                        <div class="reviewer-info">
+                            <strong>Kamran Khan</strong>
+                            <small>Verified Buyer ✅ (Islamabad)</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <h4 class="review-title">Best Wild Honey Online</h4>
+                    <p class="review-text">"Acacia and Nuts honey are premium grade. The sweetness is clean and not artificial. Quick delivery to Karachi in protective packaging."</p>
+                    <div class="reviewer">
+                        <span class="reviewer-avatar">Z</span>
+                        <div class="reviewer-info">
+                            <strong>Zainab Bibi</strong>
+                            <small>Verified Buyer ✅ (Karachi)</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <div class="newsletter-container">
+                <h2>Subscribe for Organic Perks</h2>
+                <p>Stay informed about harvest seasons, exclusive health bundles, and flash discount codes.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Enter your email address..." required style="direction: ltr; text-align: left;">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+                <div class="newsletter-success" id="newsletter-success">Thank you! You have successfully subscribed.</div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="footer-section" id="footer-section">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🌿</span>
+                        <div class="logo-text">
+                            <h2 style="color: #fff; font-size: 1.5rem; margin: 0; text-align: left;">NATURALS STORE</h2>
+                            <small style="color: #D4AF37;">PREMIUM ORGANIC</small>
+                        </div>
+                    </a>
+                    <p class="footer-about">Providing 100% natural, chemical-free organic selections to elevate your health, diet, and wellness journey.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">🔵</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">🟢</a>
+                        <a href="#" class="social-icon">🔴</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Collections</h3>
+                    <ul>
+                        <li><a href="#shop" class="cat-link" data-filter="ghee">Pure Desi Ghee</a></li>
+                        <li><a href="#shop" class="cat-link" data-filter="honey">Raw Forest Honey</a></li>
+                        <li><a href="#shop" class="cat-link" data-filter="supplements">Wellness & Shilajit</a></li>
+                        <li><a href="#shop" class="cat-link" data-filter="dates">Ajwa & Mabroom Dates</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#story-section">About Us</a></li>
+                        <li><a href="#shop">Browse All</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col contact-col">
+                    <h3>Contact Information</h3>
+                    <p>📍 Basement Al-Shafi Plaza, Chowk Mor Khunda, Nankana Sahib District, Punjab, Pakistan</p>
+                    <p>📧 info@naturalsstore.com</p>
+                    <p>📞 +92 307 4958837</p>
+                    <p>💬 WhatsApp Orders: +92 307 4958837</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Naturals Store. All Rights Reserved. Designed to Premium NASA Standards.</p>
+            </div>
+        </footer>
+
+        <!-- Side Cart Drawer -->
+        <div class="cart-overlay" id="cart-overlay"></div>
+        <div class="cart-drawer" id="cart-drawer">
+            <div class="cart-drawer-header">
+                <h3>Shopping Cart</h3>
+                <button class="close-drawer" id="close-cart-btn">&times;</button>
+            </div>
+            
+            <div class="cart-shipping-progress">
+                <span id="shipping-progress-text">Add <strong>Rs. 5,000</strong> to qualify for FREE shipping!</span>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-fill" id="shipping-progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="cart-items-container" id="cart-items-list">
+                <div class="empty-cart-msg">Your shopping cart is currently empty!</div>
+            </div>
+
+            <div class="cart-drawer-footer">
+                <div class="cart-totals">
+                    <div class="total-row">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">Rs. 0</span>
+                    </div>
+                    <div class="total-row">
+                        <span>Shipping Fee</span>
+                        <span id="cart-shipping">Rs. 0</span>
+                    </div>
+                    <div class="total-row grand-total">
+                        <span>Total Invoice</span>
+                        <span id="cart-grandtotal">Rs. 0</span>
+                    </div>
+                </div>
+                <div class="cart-actions">
+                    <button class="btn btn-primary btn-block" id="checkout-btn">Proceed to Checkout</button>
+                    <button class="btn btn-secondary btn-block" id="continue-shopping-btn">Continue Shopping</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Checkout Form Overlay -->
+        <div class="checkout-overlay" id="checkout-modal">
+            <div class="checkout-container">
+                <div class="checkout-header">
+                    <h2>Checkout Details</h2>
+                    <button class="close-checkout" id="close-checkout-btn">&times;</button>
+                </div>
+                
+                <div class="checkout-content">
+                    <!-- Shipping Form -->
+                    <form class="checkout-form" id="order-form">
+                        <h3>Shipping & Delivery Address</h3>
+                        
+                        <div class="form-group">
+                            <label for="cust-name">Full Name <span class="required">*</span></label>
+                            <input type="text" id="cust-name" required placeholder="e.g. Muhammad Ali" style="direction: ltr; text-align: left;">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cust-phone">Phone Number (WhatsApp) <span class="required">*</span></label>
+                            <input type="tel" id="cust-phone" required placeholder="e.g. 03074958837" style="direction: ltr; text-align: left;">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cust-address">Complete Address <span class="required">*</span></label>
+                            <textarea id="cust-address" rows="3" required placeholder="e.g. House No, Street No, Sector/Block, Area" style="direction: ltr; text-align: left;"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cust-city">City <span class="required">*</span></label>
+                            <input type="text" id="cust-city" required placeholder="e.g. Lahore, Karachi, Islamabad" style="direction: ltr; text-align: left;">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Payment Method</label>
+                            <div class="payment-option">
+                                <input type="radio" id="cod" name="payment" checked>
+                                <label for="cod">💵 Cash on Delivery (COD)</label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="submit-order-btn">
+                            Complete Order via WhatsApp 🟢
+                        </button>
+                    </form>
+
+                    <!-- Order Summary Panel -->
+                    <div class="checkout-summary">
+                        <h3>Order Summary</h3>
+                        <div class="checkout-summary-items" id="checkout-items-summary">
+                            <!-- Populated by app.js -->
+                        </div>
+                        
+                        <div class="checkout-totals">
+                            <div class="total-row">
+                                <span>Subtotal</span>
+                                <span id="checkout-subtotal">Rs. 0</span>
+                            </div>
+                            <div class="total-row">
+                                <span>Shipping Fee</span>
+                                <span id="checkout-shipping">Rs. 0</span>
+                            </div>
+                            <div class="total-row checkout-grand-total">
+                                <span>Total Amount</span>
+                                <span id="checkout-grandtotal">Rs. 0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick View Product Modal -->
+        <div class="quickview-overlay" id="quickview-modal">
+            <div class="quickview-container">
+                <button class="close-quickview" id="close-quickview-btn">&times;</button>
+                <div class="quickview-content" id="quickview-details">
+                    <!-- Dynamically generated by app.js -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating WhatsApp CTA -->
+        <a href="https://wa.me/923074958837?text=Hello! I am visiting Naturals Store and would like to make an inquiry." class="whatsapp-float" target="_blank" title="Contact WhatsApp">
+            <span class="wa-tooltip">Order via WhatsApp 🟢</span>
+            <svg viewBox="0 0 32 32" class="wa-icon" fill="currentColor">
+                <path d="M19.11 17.20c-.29-.14-1.74-.86-2-1-.28-.1-.49-.15-.7 1.49c-.21.15-.45.79-.61 1-.22.3-.43.08-.71-.06a9.07 9.07 0 0 1-2.65-1.63 10 10 0 0 1-1.83-2.28c-.16-.28-.02-.43.12-.57.13-.12.29-.34.43-.51.14-.17.18-.29.28-.49.1-.2.05-.38-.02-.52-.07-.14-.63-1.52-.86-2.09-.23-.55-.47-.48-.65-.49-.17 0-.36-.01-.56-.01a1.08 1.08 0 0 0-.77.36 3.29 3.29 0 0 0-1 2.43c0 1.43.76 2.82 1.34 3.6a14.28 14.28 0 0 0 5.48 4.84c3.08 1.25 3.7 1 5 .82a3.4 3.4 0 0 0 2.25-1.58 2.77 2.77 0 0 0 .2-1.58c-.08-.13-.3-.27-.59-.41zM16 2a14 14 0 0 0-6.88 26.2L7.6 30.8l2.7-.87A13.93 13.93 0 0 0 16 30a14 14 0 0 0 0-28z"/>
+            </svg>
+        </a>
+
+    </div>
+    <!-- END OF PUBLIC STOREFRONT VIEW -->
+
+
+    <!-- ADMIN DASHBOARD FULL VIEW (Default Hidden) -->
+    <div id="admin-dashboard-view" style="display: none;">
+        
+        <!-- Dashboard Top Header Bar -->
+        <header class="admin-header">
+            <div class="admin-header-container">
+                <div class="admin-brand">
+                    <span class="logo-icon">🌿</span>
+                    <div>
+                        <h2>NATURALS DASHBOARD</h2>
+                        <small id="admin-user-badge">ROLE: SUPER ADMIN</small>
+                    </div>
+                </div>
+                <div class="admin-controls">
+                    <button class="btn btn-secondary" id="admin-btn-store">Back to Store</button>
+                    <button class="btn btn-primary" id="admin-btn-logout" style="background-color: var(--accent); box-shadow: none;">Log Out</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Layout Container -->
+        <main class="admin-main">
+            
+            <!-- Statistics Summary Cards Grid -->
+            <section class="admin-stats-grid">
+                <!-- Revenue Card -->
+                <div class="stat-card revenue-card">
+                    <div class="stat-card-header">
+                        <span>Monthly Revenue</span>
+                        <span class="stat-icon">💰</span>
+                    </div>
+                    <h3 id="stat-revenue">Rs. 0</h3>
+                    <p class="stat-desc">Sum of delivered orders</p>
+                </div>
+
+                <!-- Total Orders Card -->
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <span>Total Orders</span>
+                        <span class="stat-icon">🛒</span>
+                    </div>
+                    <h3 id="stat-orders">0</h3>
+                    <p class="stat-desc">Accumulated order records</p>
+                </div>
+
+                <!-- Delivered Card -->
+                <div class="stat-card status-delivered">
+                    <div class="stat-card-header">
+                        <span>Delivered / Shipped</span>
+                        <span class="stat-icon">✅</span>
+                    </div>
+                    <h3 id="stat-delivered">0</h3>
+                    <p class="stat-desc">Dispatched to customers</p>
+                </div>
+
+                <!-- Pending Card -->
+                <div class="stat-card status-pending">
+                    <div class="stat-card-header">
+                        <span>Pending Processing</span>
+                        <span class="stat-icon">⏳</span>
+                    </div>
+                    <h3 id="stat-pending">0</h3>
+                    <p class="stat-desc">Awaiting fulfillment</p>
+                </div>
+
+                <!-- Returns Card -->
+                <div class="stat-card status-returned">
+                    <div class="stat-card-header">
+                        <span>Returned Orders</span>
+                        <span class="stat-icon">🔄</span>
+                    </div>
+                    <h3 id="stat-returned">0</h3>
+                    <p class="stat-desc">Failed delivery returns</p>
+                </div>
+            </section>
+
+            <!-- Bottom Dashboard Split Layout (Table, Profit/Loss, Targets) -->
+            <div class="admin-split-layout">
+                
+                <!-- Left Column: Orders Manager Table -->
+                <div class="admin-card orders-manager">
+                    <div class="admin-card-header">
+                        <h3>Order Records & Management</h3>
+                        <button class="btn btn-primary" id="btn-add-mock-order" style="padding: 6px 14px; font-size: 0.8rem; box-shadow: none;">+ Add Mock Order</button>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="orders-table">
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Date</th>
+                                    <th>Items</th>
+                                    <th>Total</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="orders-table-rows">
+                                <!-- Populated dynamically by app.js -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Right Column: Profit/Loss & Targets -->
+                <div class="admin-card-side-col">
+                    
+                    <!-- Profit and Loss Statement Card (Visible to Super Admin only) -->
+                    <div class="admin-card pnl-card" id="pnl-statement-card">
+                        <div class="admin-card-header">
+                            <h3>Profit & Loss Statement</h3>
+                            <span class="badge badge-sec">Super Admin Only</span>
+                        </div>
+                        <div class="pnl-details">
+                            <div class="pnl-row">
+                                <span>Gross Sales Revenue:</span>
+                                <strong id="pnl-gross-revenue">Rs. 0</strong>
+                            </div>
+                            <div class="pnl-row">
+                                <span>Cost of Goods Sold (COGS - 40%):</span>
+                                <strong id="pnl-cogs" class="cost-text">- Rs. 0</strong>
+                            </div>
+                            <div class="pnl-row">
+                                <span>Shipping & Packaging Costs:</span>
+                                <strong id="pnl-shipping" class="cost-text">- Rs. 0</strong>
+                            </div>
+                            <div class="pnl-row border-top">
+                                <span>Gross Operating Profit:</span>
+                                <strong id="pnl-gross-profit">Rs. 0</strong>
+                            </div>
+                            <div class="pnl-row">
+                                <span>Fixed Operational Overheads:</span>
+                                <strong class="cost-text">- Rs. 40,000</strong>
+                            </div>
+                            <div class="pnl-row final-net border-top">
+                                <span>Net Operating Profit/Loss:</span>
+                                <strong id="pnl-net-profit">Rs. 0</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Target Setting & Goal Tracker Card -->
+                    <div class="admin-card target-card">
+                        <div class="admin-card-header">
+                            <h3>Monthly Sales Target</h3>
+                            <button class="btn btn-primary" id="btn-edit-target" style="padding: 4px 10px; font-size: 0.75rem; box-shadow: none;">Change Target</button>
+                        </div>
+                        <div class="target-details">
+                            <div class="target-stats">
+                                <div>
+                                    <small>Monthly Goal</small>
+                                    <h4 id="target-monthly-goal">Rs. 1,500,000</h4>
+                                </div>
+                                <div style="text-align: right;">
+                                    <small>Achieved Status</small>
+                                    <h4 id="target-percentage">0%</h4>
+                                </div>
+                            </div>
+                            <div class="progress-bar-container large">
+                                <div class="progress-bar-fill target" id="target-progress-fill"></div>
+                            </div>
+                            <p class="target-summary-desc" id="target-summary-status">Current actual sales progress vs goals.</p>
+                            
+                            <!-- Hidden Edit Target Input Panel -->
+                            <div id="target-edit-panel" style="display: none; margin-top: 15px; border-top: 1px solid var(--border-color); padding-top: 15px;">
+                                <div class="form-group" style="margin-bottom: 10px;">
+                                    <label for="new-target-input">New Monthly Revenue Target (Rs.)</label>
+                                    <input type="number" id="new-target-input" value="1500000" style="padding: 8px 12px; font-size: 0.85rem;">
+                                </div>
+                                <div style="display: flex; gap: 8px; justify-content: flex-end;">
+                                    <button class="btn btn-secondary" id="btn-target-cancel" style="padding: 6px 12px; font-size: 0.8rem; border-color: var(--border-color); color: var(--text-color);">Cancel</button>
+                                    <button class="btn btn-primary" id="btn-target-save" style="padding: 6px 12px; font-size: 0.8rem; box-shadow: none;">Save Goal</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Add Product Card (Visible to Super Admin only) -->
+                    <div class="admin-card add-product-card" id="add-product-admin-card" style="display: none;">
+                        <div class="admin-card-header">
+                            <h3>Add New Product</h3>
+                            <span class="badge badge-sec">Super Admin Only</span>
+                        </div>
+                        <form id="add-product-form">
+                            <div class="form-group" style="margin-bottom: 12px;">
+                                <label for="prod-title">Product Title *</label>
+                                <input type="text" id="prod-title" required placeholder="e.g. Pure Organic Olive Oil">
+                            </div>
+                            <div class="form-group" style="margin-bottom: 12px;">
+                                <label for="prod-category">Category *</label>
+                                <select class="table-select" id="prod-category" required style="width: 100%; padding: 10px; height: auto;">
+                                    <option value="ghee">Desi Ghee</option>
+                                    <option value="honey">Organic Honey</option>
+                                    <option value="supplements">Health & Wellness</option>
+                                    <option value="dates">Dry Fruits & Dates</option>
+                                </select>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px;">
+                                <div class="form-group" style="margin-bottom: 0;">
+                                    <label for="prod-price">Sale Price (Rs.) *</label>
+                                    <input type="number" id="prod-price" required placeholder="e.g. 2400">
+                                </div>
+                                <div class="form-group" style="margin-bottom: 0;">
+                                    <label for="prod-original-price">Original Price (Rs.)</label>
+                                    <input type="number" id="prod-original-price" placeholder="e.g. 2900">
+                                </div>
+                            </div>
+                            <div class="form-group" style="margin-bottom: 12px;">
+                                <label for="prod-badge">Product Badge</label>
+                                <select class="table-select" id="prod-badge" style="width: 100%; padding: 10px; height: auto;">
+                                    <option value="">No Badge</option>
+                                    <option value="Best Seller">Best Seller</option>
+                                    <option value="New">New</option>
+                                    <option value="Hot">Hot</option>
+                                    <option value="Limited">Limited</option>
+                                </select>
+                            </div>
+                            <div class="form-group" style="margin-bottom: 12px;">
+                                <label for="prod-image">Product Image *</label>
+                                <input type="file" id="prod-image" accept="image/*" required style="padding: 6px 12px; direction: ltr;">
+                                <div id="prod-image-preview-container" style="display: none; margin-top: 10px; text-align: center;">
+                                    <img id="prod-image-preview" src="" alt="Preview" style="max-height: 100px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); display: inline-block;">
+                                </div>
+                            </div>
+                            <div class="form-group" style="margin-bottom: 15px;">
+                                <label for="prod-desc">Description *</label>
+                                <textarea id="prod-desc" rows="3" required placeholder="Describe product details, benefits, and ingredients..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" style="box-shadow: none;">Create Product Listing</button>
+                        </form>
+                    </div>
+                    
+                </div>
+            </div>
+
+        </main>
+    </div>
+    <!-- END OF ADMIN DASHBOARD VIEW -->
+
+
+    <!-- GLASSMORPHIC ADMIN LOGIN PORTAL OVERLAY -->
+    <div class="login-overlay" id="login-modal">
+        <div class="login-container">
+            <button class="close-login" id="close-login-btn">&times;</button>
+            <div class="login-header">
+                <span class="logo-icon">🌿</span>
+                <h2>Naturals Portal</h2>
+                <p>Verify details to access store administration panels.</p>
+            </div>
+            
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Username / Email Address</label>
+                    <input type="email" id="login-email" required placeholder="e.g. admin@naturals.com">
+                </div>
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label for="login-password">Security Password</label>
+                    <input type="password" id="login-password" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Authorize & Access</button>
+            </form>
+            
+            <div class="login-hints">
+                <strong>💡 DEMO ACCOUNT ACCESSIBILITY:</strong>
+                <ul>
+                    <li>Super Admin: <code>admin@naturals.com</code> (Password: <code>admin123</code>)</li>
+                    <li>Manager: <code>manager@naturals.com</code> (Password: <code>manager123</code>)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main JavaScript File -->
+    <script src="app.js"></script>
+</body>
+</html>
