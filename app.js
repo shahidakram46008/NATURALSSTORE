@@ -1,5 +1,5 @@
-﻿// -------------------------------------------------------------
-// MUSTAFA STORE - FRONTEND APP ENGINE V2 (PURE ENGLISH & ADMIN)
+// -------------------------------------------------------------
+// MUSTAFAI STORE OF NATURALS - FRONTEND APP ENGINE V4 (UTF-8 SAFE)
 // -------------------------------------------------------------
 
 // 1. PRODUCT CATALOG DATABASE (Pure English)
@@ -7,7 +7,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "cow-ghee",
         title: "Pure Cow Desi Ghee",
-        vendor: "MUSTAFA STORE",
+        vendor: "Mustafai Store",
         category: "ghee",
         image: "assets/images/ghee.jpg",
         rating: 5,
@@ -25,7 +25,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "buffalo-ghee",
         title: "Pure Buffalo Desi Ghee",
-        vendor: "MUSTAFA STORE",
+        vendor: "Mustafai Store",
         category: "ghee",
         image: "assets/images/ghee.jpg",
         rating: 5,
@@ -41,7 +41,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "shilajit",
         title: "Pure Himalayan Shilajit",
-        vendor: "MUSTAFA STORE",
+        vendor: "Mustafai Store",
         category: "supplements",
         image: "assets/images/shilajit.jpg",
         rating: 5,
@@ -58,7 +58,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "wild-honey",
         title: "Wild Berry Honey - Small Bee",
-        vendor: "MUSTAFA STORE",
+        vendor: "Mustafai Store",
         category: "honey",
         image: "assets/images/honey.jpg",
         rating: 5,
@@ -74,7 +74,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "acacia-honey",
         title: "Pure Acacia Honey",
-        vendor: "MUSTAFA STORE",
+        vendor: "Mustafai Store",
         category: "honey",
         image: "assets/images/honey.jpg",
         rating: 4.8,
@@ -90,7 +90,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "nuts-honey",
         title: "Gold Nuts Saffron Honey",
-        vendor: "MUSTAFA STORE",
+        vendor: "Mustafai Store",
         category: "honey",
         image: "assets/images/honey.jpg",
         rating: 5,
@@ -105,7 +105,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "mabroom-dates",
         title: "Premium Mabroom Dates",
-        vendor: "MUSTAFA STORE",
+        vendor: "Mustafai Store",
         category: "dates",
         image: "assets/images/dates.jpg",
         rating: 5,
@@ -120,7 +120,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "ajwa-dates",
         title: "A-Grade Ajwa Dates",
-        vendor: "MUSTAFA STORE",
+        vendor: "Mustafai Store",
         category: "dates",
         image: "assets/images/dates.jpg",
         rating: 5,
@@ -135,7 +135,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "pain-oil",
         title: "Pain Away Rapid Relief Oil",
-        vendor: "MUSTAFA STORE",
+        vendor: "Mustafai Store",
         category: "supplements",
         image: "assets/images/hero_bg.jpg",
         rating: 4.9,
@@ -150,7 +150,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "moringa-tabs",
         title: "Organic Moringa Tablets",
-        vendor: "MUSTAFA STORE",
+        vendor: "Mustafai Store",
         category: "supplements",
         image: "assets/images/hero_bg.jpg",
         rating: 4.8,
@@ -326,7 +326,7 @@ function getStarsHTML(rating) {
     let stars = "";
     const full = Math.floor(rating);
     for (let i = 0; i < 5; i++) {
-        stars += i < full ? "â˜…" : "â˜†";
+        stars += i < full ? "★" : "☆";
     }
     return stars;
 }
@@ -443,7 +443,7 @@ function updateCartUI() {
     
     if (progressText) {
         if (subtotal >= FREE_SHIPPING_LIMIT) {
-            progressText.innerHTML = `ðŸŽ‰ Congratulations! Your order qualifies for <strong>FREE Shipping</strong>.`;
+            progressText.innerHTML = `🎉 Congratulations! Your order qualifies for <strong>FREE Shipping</strong>.`;
         } else {
             const diff = FREE_SHIPPING_LIMIT - subtotal;
             progressText.innerHTML = `Add <strong>Rs. ${diff.toLocaleString()}</strong> more to unlock <strong>FREE Shipping</strong>.`;
@@ -547,7 +547,7 @@ function setupCheckoutForm() {
         }
         
         // Build whatsapp message
-        let text = `*New Order Placed - MUSTAFA STORE* ðŸŒ¿\n`;
+        let text = `*New Order Placed - Mustafai Store of Naturals* 🌿\n`;
         text += `------------------------------------------------\n`;
         text += `*Customer Name:* ${name}\n`;
         text += `*Phone/WhatsApp:* ${phone}\n`;
@@ -579,12 +579,12 @@ function setupCheckoutForm() {
         // Create Mock Order entry for admin dashboard database!
         const randomIdNum = Math.floor(1000 + Math.random() * 9000);
         const newOrder = {
-            id: `NS-${randomIdNum}`,
+            id: `MS-${randomIdNum}`,
             customer: name,
             date: new Date().toISOString().split('T')[0],
             items: itemsSummaryArr.join(', '),
             total: grandTotal,
-            status: "Pending" // Starts as Pending
+            status: "Pending"
         };
         
         orders.push(newOrder);
@@ -698,7 +698,7 @@ window.addQvToCart = function(productId) {
     document.getElementById("quickview-modal")?.classList.remove("active");
 };
 
-// 7. MOCK PORTAL & AUTH ENGINE (NEW V2)
+// 7. MOCK PORTAL & AUTH ENGINE
 function handleLogin(email, password) {
     const user = USER_ROLES[email];
     if (user && user.password === password) {
@@ -709,7 +709,7 @@ function handleLogin(email, password) {
         showDashboard();
         alert(`Access Granted: Logged in as ${currentUser.role}`);
     } else {
-        alert("Invalid authorization credentials! Please check inputs.");
+        alert("Invalid credentials! Please check entries.");
     }
 }
 
@@ -787,7 +787,7 @@ function calculateDashboardStats() {
     // Profit and Loss calculations (Admin only)
     if (currentUser.role === "Super Admin") {
         const cogs = Math.round(revenue * 0.40); // COGS at 40%
-        const shippingCosts = (delivered + returned) * RsToNum(STANDARD_SHIPPING_FEE); // shipping cost
+        const shippingCosts = (delivered + returned) * RsToNum(STANDARD_SHIPPING_FEE);
         const grossOperatingProfit = revenue - cogs - shippingCosts;
         const fixedOverheads = 40000;
         const netProfit = grossOperatingProfit - fixedOverheads;
@@ -815,7 +815,7 @@ function calculateDashboardStats() {
     const desc = document.getElementById("target-summary-status");
     if (desc) {
         if (percentage >= 100) {
-            desc.innerText = `ðŸŽ‰ Target Achieved! Great job this month.`;
+            desc.innerText = `🎉 Target Achieved! Great job this month.`;
         } else {
             const diff = currentTarget - revenue;
             desc.innerText = `Rs. ${diff.toLocaleString()} remaining to hit target.`;
@@ -839,9 +839,6 @@ function renderOrdersTable() {
     
     sorted.forEach((o) => {
         const row = document.createElement("tr");
-        
-        // Status classes for dropdown
-        const statusClass = o.status.toLowerCase();
         
         row.innerHTML = `
             <td><strong>${o.id}</strong></td>
@@ -876,7 +873,6 @@ window.changeOrderStatus = function(orderId, newStatus) {
         order.status = newStatus;
         localStorage.setItem("ms_orders", JSON.stringify(orders));
         calculateDashboardStats();
-        // Keep order in the same view without re-rendering row inputs focus
     }
 };
 
@@ -907,7 +903,7 @@ function addRandomMockOrder() {
     const randomIdNum = Math.floor(1000 + Math.random() * 9000);
     
     const newOrder = {
-        id: `NS-${randomIdNum}`,
+        id: `MS-${randomIdNum}`,
         customer: randomCustomer,
         date: new Date().toISOString().split('T')[0],
         items: `${randomProduct.title} (${randomVariant.name}) x${qty}`,
@@ -928,7 +924,6 @@ function setupEventListeners() {
     const navLinks = document.querySelectorAll(".nav-link");
     navLinks.forEach(link => {
         link.addEventListener("click", function(e) {
-            // Check if Admin Portal clicked
             if (this.id === "nav-admin-portal") {
                 e.preventDefault();
                 if (currentUser) {
@@ -1112,7 +1107,7 @@ function setupEventListeners() {
             const newProduct = {
                 id: randomId,
                 title: title,
-                vendor: "MUSTAFA STORE",
+                vendor: "Mustafai Store",
                 category: category,
                 image: base64ImageString,
                 rating: 5,
@@ -1219,4 +1214,3 @@ document.head.appendChild(styleSheet);
 
 // Execute App Engine
 window.addEventListener("DOMContentLoaded", init);
-
