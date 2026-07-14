@@ -1,5 +1,5 @@
-// -------------------------------------------------------------
-// NATURALS STORE - FRONTEND APP ENGINE V2 (PURE ENGLISH & ADMIN)
+﻿// -------------------------------------------------------------
+// MUSTAFA STORE - FRONTEND APP ENGINE V2 (PURE ENGLISH & ADMIN)
 // -------------------------------------------------------------
 
 // 1. PRODUCT CATALOG DATABASE (Pure English)
@@ -7,7 +7,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "cow-ghee",
         title: "Pure Cow Desi Ghee",
-        vendor: "Naturals Store",
+        vendor: "MUSTAFA STORE",
         category: "ghee",
         image: "assets/images/ghee.jpg",
         rating: 5,
@@ -25,7 +25,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "buffalo-ghee",
         title: "Pure Buffalo Desi Ghee",
-        vendor: "Naturals Store",
+        vendor: "MUSTAFA STORE",
         category: "ghee",
         image: "assets/images/ghee.jpg",
         rating: 5,
@@ -41,7 +41,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "shilajit",
         title: "Pure Himalayan Shilajit",
-        vendor: "Naturals Store",
+        vendor: "MUSTAFA STORE",
         category: "supplements",
         image: "assets/images/shilajit.jpg",
         rating: 5,
@@ -58,7 +58,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "wild-honey",
         title: "Wild Berry Honey - Small Bee",
-        vendor: "Naturals Store",
+        vendor: "MUSTAFA STORE",
         category: "honey",
         image: "assets/images/honey.jpg",
         rating: 5,
@@ -74,7 +74,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "acacia-honey",
         title: "Pure Acacia Honey",
-        vendor: "Naturals Store",
+        vendor: "MUSTAFA STORE",
         category: "honey",
         image: "assets/images/honey.jpg",
         rating: 4.8,
@@ -90,7 +90,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "nuts-honey",
         title: "Gold Nuts Saffron Honey",
-        vendor: "Naturals Store",
+        vendor: "MUSTAFA STORE",
         category: "honey",
         image: "assets/images/honey.jpg",
         rating: 5,
@@ -105,7 +105,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "mabroom-dates",
         title: "Premium Mabroom Dates",
-        vendor: "Naturals Store",
+        vendor: "MUSTAFA STORE",
         category: "dates",
         image: "assets/images/dates.jpg",
         rating: 5,
@@ -120,7 +120,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "ajwa-dates",
         title: "A-Grade Ajwa Dates",
-        vendor: "Naturals Store",
+        vendor: "MUSTAFA STORE",
         category: "dates",
         image: "assets/images/dates.jpg",
         rating: 5,
@@ -135,7 +135,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "pain-oil",
         title: "Pain Away Rapid Relief Oil",
-        vendor: "Naturals Store",
+        vendor: "MUSTAFA STORE",
         category: "supplements",
         image: "assets/images/hero_bg.jpg",
         rating: 4.9,
@@ -150,7 +150,7 @@ const DEFAULT_PRODUCTS = [
     {
         id: "moringa-tabs",
         title: "Organic Moringa Tablets",
-        vendor: "Naturals Store",
+        vendor: "MUSTAFA STORE",
         category: "supplements",
         image: "assets/images/hero_bg.jpg",
         rating: 4.8,
@@ -171,8 +171,8 @@ const STANDARD_SHIPPING_FEE = 200;
 
 // Demo accounts database
 const USER_ROLES = {
-    "admin@naturals.com": { password: "admin123", role: "Super Admin" },
-    "manager@naturals.com": { password: "manager123", role: "Manager" }
+    "admin@mustafastore.com": { password: "admin123", role: "Super Admin" },
+    "manager@mustafastore.com": { password: "manager123", role: "Manager" }
 };
 
 // Initial Seeding Data for Mock Orders Database
@@ -199,35 +199,35 @@ let currentTarget = 1500000; // Rs. 1.5 Million Default
 // Startup Seeder & LocalStorage Loader
 function init() {
     // Products Seeder
-    const savedProducts = localStorage.getItem("ns_products");
+    const savedProducts = localStorage.getItem("ms_products");
     if (savedProducts) {
         products = JSON.parse(savedProducts);
     } else {
         products = DEFAULT_PRODUCTS;
-        localStorage.setItem("ns_products", JSON.stringify(products));
+        localStorage.setItem("ms_products", JSON.stringify(products));
     }
 
     // Cart/Wishlist
-    const savedCart = localStorage.getItem("ns_cart");
-    const savedWishlist = localStorage.getItem("ns_wishlist");
+    const savedCart = localStorage.getItem("ms_cart");
+    const savedWishlist = localStorage.getItem("ms_wishlist");
     if (savedCart) cart = JSON.parse(savedCart);
     if (savedWishlist) wishlist = JSON.parse(savedWishlist);
 
     // Orders Seeder
-    const savedOrders = localStorage.getItem("ns_orders");
+    const savedOrders = localStorage.getItem("ms_orders");
     if (savedOrders) {
         orders = JSON.parse(savedOrders);
     } else {
         orders = INITIAL_ORDERS;
-        localStorage.setItem("ns_orders", JSON.stringify(orders));
+        localStorage.setItem("ms_orders", JSON.stringify(orders));
     }
 
     // Monthly Target
-    const savedTarget = localStorage.getItem("ns_target");
+    const savedTarget = localStorage.getItem("ms_target");
     if (savedTarget) currentTarget = parseInt(savedTarget);
 
     // Check user session
-    const savedUser = sessionStorage.getItem("ns_user");
+    const savedUser = sessionStorage.getItem("ms_user");
     if (savedUser) {
         currentUser = JSON.parse(savedUser);
         showDashboard();
@@ -326,7 +326,7 @@ function getStarsHTML(rating) {
     let stars = "";
     const full = Math.floor(rating);
     for (let i = 0; i < 5; i++) {
-        stars += i < full ? "★" : "☆";
+        stars += i < full ? "â˜…" : "â˜†";
     }
     return stars;
 }
@@ -443,7 +443,7 @@ function updateCartUI() {
     
     if (progressText) {
         if (subtotal >= FREE_SHIPPING_LIMIT) {
-            progressText.innerHTML = `🎉 Congratulations! Your order qualifies for <strong>FREE Shipping</strong>.`;
+            progressText.innerHTML = `ðŸŽ‰ Congratulations! Your order qualifies for <strong>FREE Shipping</strong>.`;
         } else {
             const diff = FREE_SHIPPING_LIMIT - subtotal;
             progressText.innerHTML = `Add <strong>Rs. ${diff.toLocaleString()}</strong> more to unlock <strong>FREE Shipping</strong>.`;
@@ -484,8 +484,8 @@ window.toggleWishlist = function(productId) {
 };
 
 function saveState() {
-    localStorage.setItem("ns_cart", JSON.stringify(cart));
-    localStorage.setItem("ns_wishlist", JSON.stringify(wishlist));
+    localStorage.setItem("ms_cart", JSON.stringify(cart));
+    localStorage.setItem("ms_wishlist", JSON.stringify(wishlist));
 }
 
 // 5. DRAWER AND MODAL TOGGLES
@@ -547,7 +547,7 @@ function setupCheckoutForm() {
         }
         
         // Build whatsapp message
-        let text = `*New Order Placed - Naturals Store* 🌿\n`;
+        let text = `*New Order Placed - MUSTAFA STORE* ðŸŒ¿\n`;
         text += `------------------------------------------------\n`;
         text += `*Customer Name:* ${name}\n`;
         text += `*Phone/WhatsApp:* ${phone}\n`;
@@ -588,7 +588,7 @@ function setupCheckoutForm() {
         };
         
         orders.push(newOrder);
-        localStorage.setItem("ns_orders", JSON.stringify(orders));
+        localStorage.setItem("ms_orders", JSON.stringify(orders));
         
         const encodedText = encodeURIComponent(text);
         const waURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedText}`;
@@ -703,7 +703,7 @@ function handleLogin(email, password) {
     const user = USER_ROLES[email];
     if (user && user.password === password) {
         currentUser = { email: email, role: user.role };
-        sessionStorage.setItem("ns_user", JSON.stringify(currentUser));
+        sessionStorage.setItem("ms_user", JSON.stringify(currentUser));
         
         document.getElementById("login-modal").classList.remove("active");
         showDashboard();
@@ -750,7 +750,7 @@ function exitDashboard() {
 
 function logout() {
     currentUser = null;
-    sessionStorage.removeItem("ns_user");
+    sessionStorage.removeItem("ms_user");
     exitDashboard();
     alert("Logged out successfully.");
 }
@@ -815,7 +815,7 @@ function calculateDashboardStats() {
     const desc = document.getElementById("target-summary-status");
     if (desc) {
         if (percentage >= 100) {
-            desc.innerText = `🎉 Target Achieved! Great job this month.`;
+            desc.innerText = `ðŸŽ‰ Target Achieved! Great job this month.`;
         } else {
             const diff = currentTarget - revenue;
             desc.innerText = `Rs. ${diff.toLocaleString()} remaining to hit target.`;
@@ -874,7 +874,7 @@ window.changeOrderStatus = function(orderId, newStatus) {
     const order = orders.find(o => o.id === orderId);
     if (order) {
         order.status = newStatus;
-        localStorage.setItem("ns_orders", JSON.stringify(orders));
+        localStorage.setItem("ms_orders", JSON.stringify(orders));
         calculateDashboardStats();
         // Keep order in the same view without re-rendering row inputs focus
     }
@@ -884,7 +884,7 @@ window.deleteMockOrder = function(orderId) {
     if (!confirm(`Are you sure you want to delete order ${orderId}?`)) return;
     
     orders = orders.filter(o => o.id !== orderId);
-    localStorage.setItem("ns_orders", JSON.stringify(orders));
+    localStorage.setItem("ms_orders", JSON.stringify(orders));
     
     calculateDashboardStats();
     renderOrdersTable();
@@ -916,7 +916,7 @@ function addRandomMockOrder() {
     };
     
     orders.push(newOrder);
-    localStorage.setItem("ns_orders", JSON.stringify(orders));
+    localStorage.setItem("ms_orders", JSON.stringify(orders));
     
     calculateDashboardStats();
     renderOrdersTable();
@@ -1024,7 +1024,7 @@ function setupEventListeners() {
         const val = parseInt(document.getElementById("new-target-input").value);
         if (val && val > 0) {
             currentTarget = val;
-            localStorage.setItem("ns_target", currentTarget);
+            localStorage.setItem("ms_target", currentTarget);
             calculateDashboardStats();
             document.getElementById("target-edit-panel").style.display = "none";
             alert("Monthly target updated successfully!");
@@ -1112,7 +1112,7 @@ function setupEventListeners() {
             const newProduct = {
                 id: randomId,
                 title: title,
-                vendor: "Naturals Store",
+                vendor: "MUSTAFA STORE",
                 category: category,
                 image: base64ImageString,
                 rating: 5,
@@ -1126,7 +1126,7 @@ function setupEventListeners() {
             };
             
             products.push(newProduct);
-            localStorage.setItem("ns_products", JSON.stringify(products));
+            localStorage.setItem("ms_products", JSON.stringify(products));
             
             // Re-render
             const activeFilter = document.querySelector(".filter-btn.active")?.getAttribute("data-filter") || "all";
@@ -1219,3 +1219,4 @@ document.head.appendChild(styleSheet);
 
 // Execute App Engine
 window.addEventListener("DOMContentLoaded", init);
+
